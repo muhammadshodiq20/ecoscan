@@ -7,6 +7,7 @@ const morgan = require('morgan');
 const mongoose = require('mongoose');
 
 const app = express();
+app.set('trust proxy', 1);
 
 // ─── CORS — izinkan semua origin saat development ─────────────────
 app.use(cors({
